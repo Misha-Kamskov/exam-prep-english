@@ -1,4 +1,5 @@
 import 'package:auto_route/auto_route.dart';
+import 'package:exam_prep_english/app/router/app_router.dart';
 import 'package:exam_prep_english/features/practice/modes/official_tests/widgets/official_test_card.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -75,7 +76,7 @@ class OfficialTestsScreen extends StatelessWidget {
                 Expanded(
                   child: ListView.separated(
                     padding: const EdgeInsets.only(bottom: 100),
-                    itemCount: 10,
+                    itemCount: 1,
                     separatorBuilder: (context, index) =>
                         const SizedBox(height: 12),
                     itemBuilder: (context, index) {
@@ -84,7 +85,9 @@ class OfficialTestsScreen extends StatelessWidget {
                         testType: 'НМТ',
                         questions: 32,
                         durationMinutes: 60,
-                        onClick: () {},
+                        onClick: () {
+                          context.router.push(const OfficialTestDetailRoute());
+                        },
                       );
                     },
                   ),

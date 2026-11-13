@@ -3,6 +3,7 @@ import 'package:exam_prep_english/features/practice/modes/official_tests/present
 import 'package:flutter/cupertino.dart';
 
 import '../../features/main/presentation/screens/main_screen.dart';
+import '../../features/practice/modes/official_tests/presentation/official_test_detail_screen.dart';
 import '../../features/practice/presentation/screens/practice_screen.dart';
 import '../../features/profile/presentation/screens/profile_screen.dart';
 
@@ -47,6 +48,10 @@ class AppRouter extends RootStackRouter {
     AutoRoute(
       page: OfficialTestsRoute.page,
       path: '/official_tests',
+    ),
+    AutoRoute(
+      page: OfficialTestDetailRoute.page,
+      path: '/official_test_detail',
     ),
   ];
 }

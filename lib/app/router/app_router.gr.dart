@@ -27,6 +27,22 @@ class MainRoute extends PageRouteInfo<void> {
 }
 
 /// generated route for
+/// [OfficialTestDetailScreen]
+class OfficialTestDetailRoute extends PageRouteInfo<void> {
+  const OfficialTestDetailRoute({List<PageRouteInfo>? children})
+    : super(OfficialTestDetailRoute.name, initialChildren: children);
+
+  static const String name = 'OfficialTestDetailRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const OfficialTestDetailScreen();
+    },
+  );
+}
+
+/// generated route for
 /// [OfficialTestsScreen]
 class OfficialTestsRoute extends PageRouteInfo<void> {
   const OfficialTestsRoute({List<PageRouteInfo>? children})
